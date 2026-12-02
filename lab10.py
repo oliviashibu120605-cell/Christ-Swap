@@ -19,6 +19,27 @@ COLS = [
 TEXT_COLS = ["Name", "Course", "Department", "Campus", "Category", "Skill_Offered", "Skill_Wanted"]
 FILTER_COLS = ["Department", "Campus", "Category", "Year", "Day", "Slot", "Mode"]
 
+SEED_ROWS = [
+    ("Aarav Nair", "MCA", "Computer Science", "Central Campus", 2, "Tech", "Python", "System Design", "Mon", "8-10 AM", "Online", 8, 4.7, "2026-08-10"),
+    ("Diya Menon", "MCA", "Computer Science", "Central Campus", 2, "Data", "SQL & Pandas", "Machine Learning", "Tue", "10-12 PM", "Hybrid", 6, 4.5, "2026-08-14"),
+    ("Rohan Verma", "B.Tech", "Computer Science", "Central Campus", 3, "Tech", "React & JS", "Docker", "Wed", "1-3 PM", "In-Person", 10, 4.8, "2026-08-18"),
+    ("Ananya Rao", "MCA", "Data Science", "Central Campus", 1, "Data", "Statistics", "Python", "Thu", "3-5 PM", "Online", 4, 4.3, "2026-09-02"),
+    ("Kabir Sharma", "B.Tech", "Automobile Engineering", "Central Campus", 2, "Engineering", "SolidWorks", "Python", "Mon", "8-10 AM", "In-Person", 5, 4.4, "2026-09-05"),
+    ("Meera Krishnan", "M.Sc", "Data Science", "Central Campus", 2, "Data", "Machine Learning", "SQL & Pandas", "Fri", "10-12 PM", "Online", 9, 4.6, "2026-09-11"),
+    ("Vikram Pillai", "MBA", "Management", "Central Campus", 1, "Career", "Pitch Decks", "Data Analysis", "Sat", "1-3 PM", "Hybrid", 7, 4.2, "2026-09-16"),
+    ("Neha Kulkarni", "B.Com", "Commerce", "Bannerghatta Road", 2, "Finance", "Excel & Tally", "UI/UX Design", "Tue", "3-5 PM", "Online", 6, 4.5, "2026-09-20"),
+    ("Siddharth Jain", "MCA", "Computer Science", "Central Campus", 2, "Tech", "Git & Linux", "Cloud Basics", "Wed", "5-7 PM", "Online", 11, 4.9, "2026-09-25"),
+    ("Pooja Hegde", "B.Des", "Design", "Central Campus", 3, "Design", "Figma & UI", "Frontend Dev", "Thu", "10-12 PM", "Hybrid", 8, 4.7, "2026-10-01"),
+    ("Arjun Das", "B.Tech", "Electronics", "Kengeri Campus", 3, "Tech", "C & Embedded", "Python", "Fri", "1-3 PM", "In-Person", 5, 4.1, "2026-10-06"),
+    ("Sneha Iyer", "BA", "English & Media", "Central Campus", 2, "Communication", "Public Speaking", "Video Editing", "Sat", "10-12 PM", "In-Person", 7, 4.6, "2026-10-12"),
+    ("Karthik Reddy", "MCA", "Computer Science", "Central Campus", 1, "Tech", "Java & DSA", "System Design", "Mon", "3-5 PM", "Online", 3, 4.2, "2026-10-18"),
+    ("Nandini Joshi", "M.Sc", "Statistics", "Central Campus", 1, "Data", "R & Stats", "SQL & Pandas", "Tue", "8-10 AM", "Online", 6, 4.4, "2026-10-24"),
+    ("Raghavendra Bhat", "BBA", "Management", "Yeshwanthpur Campus", 2, "Career", "Resume Prep", "Excel & Tally", "Wed", "10-12 PM", "Hybrid", 4, 4.0, "2026-10-30"),
+    ("Tara George", "B.Sc", "Computer Science", "Central Campus", 3, "Tech", "Web Dev", "Machine Learning", "Thu", "1-3 PM", "Online", 9, 4.8, "2026-11-05"),
+    ("Devansh Kapoor", "B.Tech", "Mechanical", "Kengeri Campus", 2, "Engineering", "AutoCAD", "SolidWorks", "Fri", "3-5 PM", "In-Person", 5, 4.3, "2026-11-12"),
+    ("Isha Chatterjee", "MCA", "Computer Science", "Central Campus", 2, "Data", "Data Viz", "Git & Linux", "Sat", "3-5 PM", "Online", 7, 4.6, "2026-11-20"),
+]
+
 
 def ph(db_type: str) -> str:
     return "?" if db_type == "SQLite" else "%s"
@@ -30,10 +51,8 @@ def open_conn(db_type: str, sqlite_file: str, mysql_cfg: dict, include_db: bool 
         conn.execute("PRAGMA foreign_keys = ON")
         return conn
     cfg = {
-        "host": mysql_cfg["host"],
-        "port": int(mysql_cfg["port"]),
-        "user": mysql_cfg["user"],
-        "password": mysql_cfg["password"],
+        "host": mysql_cfg["host"], "port": int(mysql_cfg["port"]),
+        "user": mysql_cfg["user"], "password": mysql_cfg["password"],
     }
     if include_db:
         cfg["database"] = mysql_cfg["database"]
@@ -59,6 +78,32 @@ def db_exec(db_type: str, sqlite_file: str, mysql_cfg: dict, sql: str, params=()
             except Exception:
                 pass
         return (False, pd.DataFrame()) if fetch else (False, f"DB error: {exc}")
+    finally:
+        for obj in (cur, conn):
+            if obj:
+                try:
+                    obj.close()
+                except Exception:
+                    pass
+
+
+def seed_members(db_type: str, sqlite_file: str, mysql_cfg: dict, rows=SEED_ROWS):
+    p = ph(db_type)
+    sql = f"INSERT INTO members ({', '.join(COLS)}) VALUES ({', '.join([p] * len(COLS))})"
+    conn = cur = None
+    try:
+        conn = open_conn(db_type, sqlite_file, mysql_cfg)
+        cur = conn.cursor()
+        cur.executemany(sql, rows)
+        conn.commit()
+        return True, f"Inserted {len(rows)} sample rows."
+    except Exception as exc:
+        if conn:
+            try:
+                conn.rollback()
+            except Exception:
+                pass
+        return False, f"Seed error: {exc}"
     finally:
         for obj in (cur, conn):
             if obj:
@@ -118,7 +163,13 @@ def init_db(db_type: str, sqlite_file: str, mysql_cfg: dict):
         """
     )
     ok, msg = db_exec(db_type, sqlite_file, mysql_cfg, ddl, ok_msg=f"Connected to {db_type}")
-    return (True, f"Connected to {db_type}") if ok else (False, msg)
+    if not ok:
+        return False, msg
+
+    ok_c, df_c = db_exec(db_type, sqlite_file, mysql_cfg, "SELECT COUNT(*) AS cnt FROM members", fetch=True)
+    if ok_c and not df_c.empty and int(df_c.iloc[0]["cnt"]) == 0:
+        seed_members(db_type, sqlite_file, mysql_cfg)
+    return True, f"Connected to {db_type}"
 
 
 def validate_data(d: dict) -> list[str]:
@@ -241,11 +292,13 @@ if not ok_db:
     st.error(msg_db)
     st.stop()
 st.sidebar.success(msg_db)
-
 page = st.sidebar.radio("Operation", ["Create", "Read", "Update", "Delete"])
 
 if page == "Create":
     st.header("Create Member")
+    if st.button("Insert 18 Sample Rows"):
+        ok_s, msg_s = seed_members(db_type, sqlite_file, mysql_cfg)
+        (st.success if ok_s else st.error)(msg_s)
     with st.form("c_form", clear_on_submit=True):
         d = member_form(k="c")
         if st.form_submit_button("Insert", type="primary"):
