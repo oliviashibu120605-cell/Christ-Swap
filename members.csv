@@ -1,0 +1,311 @@
+Student_ID,Name,Department,Year,Campus,Category,Skill_Offered,Skill_Wanted,Course,Day,Slot,Mode,Sessions_Done,Rating,Joined_On
+1001,Tanvi Naik,MCA,1,Kengeri,Technology,REST APIs,Graphic Design,Data Mining,Wed,3-5 PM,Offline,13,4.4,2026-04-23
+1002,Akash Joseph,BA Languages,3,Central Campus,Languages,German,Digital Marketing,Linguistics,Tue,10-12 PM,Online,27,3.9,2026-05-17
+1003,Akash Khan,MBA,2,Central Campus,Management,Market Research,SQL,Business Analytics,Tue,8-10 AM,Offline,29,4.4,2026-05-16
+1004,Priya Reddy,MCA,1,Kengeri,Technology,Cyber Security Basics,Statistics,Data Mining,Wed,8-10 AM,Hybrid,0,,2026-09-27
+1005,Karthik Naik,B.Com,3,Central Campus,Commerce,Excel,Web Development,Business Law,Thu,8-10 AM,Offline,11,4.3,2026-09-17
+1006,Pooja Gowda,B.Com,3,Bannerghatta Road,Commerce,Banking Basics,Power BI,Income Tax,Mon,5-7 PM,Hybrid,23,4.8,2026-04-15
+1007,Kiran Verma,BA Psychology,3,Delhi NCR,Social Science,Research Methods,Excel,Statistics for Psychology,Thu,8-10 AM,Online,22,4.0,2026-03-18
+1008,Rahul Rao,BBA,3,Central Campus,Management,Business Communication,Python,Marketing Management,Tue,1-3 PM,Offline,21,4.8,2026-01-27
+1009,Nandini George,B.Com,2,Central Campus,Commerce,Stock Market Basics,Power BI,Business Law,Sat,10-12 PM,Online,1,3.9,2026-04-01
+1010,Divya Verma,BA English,2,Central Campus,Languages,Editing and Proofreading,Web Development,Linguistics,Tue,1-3 PM,Online,13,4.5,2026-09-10
+1011,Nikhil Sharma,BA English,1,Yeshwanthpur,Languages,Content Writing,GST and Taxation,Translation Studies,Wed,1-3 PM,Hybrid,19,3.6,2026-05-22
+1012,Rahul Naik,BA Psychology,1,Yeshwanthpur,Social Science,Research Methods,Excel,Research Methods,Sat,3-5 PM,Offline,0,,2026-11-11
+1013,Imran Menon,MCA,1,Yeshwanthpur,Technology,REST APIs,Statistics,Software Engineering,Thu,5-7 PM,Hybrid,32,4.1,2026-05-14
+1014,Aditya Patel,MCA,2,Delhi NCR,Technology,Machine Learning,Lab Report Writing,Advanced DBMS,Mon,3-5 PM,Offline,24,4.3,2026-06-19
+1015,Tanvi Joseph,BA Psychology,2,Bannerghatta Road,Social Science,Research Methods,Financial Accounting,Statistics for Psychology,Tue,1-3 PM,Hybrid,0,,2026-11-23
+1016,Aarav Khan,B.Com,2,Central Campus,Commerce,Stock Market Basics,Public Speaking,Cost Accounting,Thu,10-12 PM,Hybrid,9,5.0,2026-08-20
+1017,Lakshmi Khan,BA Psychology,3,Central Campus,Social Science,Counselling Basics,Content Writing,Research Methods,Thu,8-10 AM,Offline,3,4.6,2026-06-28
+1018,Aarav Hegde,BA Visual Arts,3,Central Campus,Arts and Design,Graphic Design,Web Development,Art History,Mon,5-7 PM,Offline,5,3.0,2026-06-02
+1019,Priya Pillai,BA English,1,Delhi NCR,Languages,Debate,Video Editing,Linguistics,Wed,1-3 PM,Hybrid,6,4.2,2026-04-06
+1020,Anjali Naik,B.Com,2,Bannerghatta Road,Commerce,GST and Taxation,Power BI,Income Tax,Thu,10-12 PM,Online,35,4.2,2026-02-10
+1021,Vikram Khan,MBA,1,Kengeri,Management,Market Research,Python,Business Analytics,Thu,5-7 PM,Offline,7,4.6,2026-09-26
+1022,Tanvi Fernandes,BA English,3,Bannerghatta Road,Languages,Creative Writing,Web Development,Translation Studies,Tue,8-10 AM,Offline,2,4.3,2026-10-11
+1023,Arjun Fernandes,BCA,3,Kengeri,Technology,Java,Financial Accounting,Web Technologies,Fri,8-10 AM,Offline,6,4.0,2026-03-22
+1024,Nikhil George,MBA,2,Yeshwanthpur,Management,Market Research,Python,Operations Management,Wed,10-12 PM,Offline,17,4.8,2026-02-23
+1025,Shreya Verma,BCA,3,Central Campus,Technology,SQL,Public Speaking,DBMS,Mon,1-3 PM,Offline,17,4.2,2026-06-02
+1026,Zoya Fernandes,B.Sc,2,Bannerghatta Road,Science and Math,Linear Algebra,Negotiation,Numerical Methods,Mon,8-10 AM,Online,16,5.0,2026-05-04
+1027,Ananya Kumar,MBA,2,Central Campus,Management,Negotiation,SQL,Financial Management,Fri,3-5 PM,Offline,10,4.3,2026-08-26
+1028,Anjali Patel,B.Sc,1,Central Campus,Science and Math,R Programming,Excel,Calculus,Tue,5-7 PM,Offline,21,4.1,2026-04-01
+1029,Vikram Bhat,B.Com,1,Yeshwanthpur,Commerce,Excel,Digital Marketing,Income Tax,Thu,1-3 PM,Online,0,,2026-11-01
+1030,Varun Gowda,B.Sc,3,Central Campus,Science and Math,Statistics,Python,Physics Lab,Fri,8-10 AM,Hybrid,4,3.9,2026-11-03
+1031,Varun Fernandes,MBA,1,Bannerghatta Road,Management,Power BI,Python,Financial Management,Mon,10-12 PM,Online,10,3.8,2026-09-17
+1032,Abhay Pillai,B.Sc,2,Central Campus,Science and Math,Linear Algebra,Public Speaking,Physics Lab,Fri,1-3 PM,Online,14,3.5,2026-08-05
+1033,Harsh Shetty,BA Languages,1,Delhi NCR,Languages,French,Python,Comparative Literature,Wed,5-7 PM,Online,0,,2026-11-25
+1034,Priya Rao,BCA,3,Central Campus,Technology,Web Development,Excel,Data Structures,Wed,3-5 PM,Hybrid,8,3.7,2026-07-26
+1035,Riya Menon,BCA,3,Central Campus,Technology,Python,UI/UX Design,Data Structures,Fri,3-5 PM,Hybrid,0,,2026-07-22
+1036,Tarun Patel,MBA,1,Bannerghatta Road,Management,Negotiation,Python,Financial Management,Mon,3-5 PM,Offline,21,5.0,2026-07-25
+1037,Imran Kumar,BCA,3,Central Campus,Technology,Python,UI/UX Design,Computer Networks,Thu,1-3 PM,Online,31,4.6,2026-05-24
+1038,Vikram Rao,BA Psychology,2,Central Campus,Social Science,Research Methods,Excel,Developmental Psychology,Thu,8-10 AM,Offline,0,,2026-01-27
+1039,Rahul Singh,B.Com,3,Yeshwanthpur,Commerce,Excel,SQL,Business Law,Mon,5-7 PM,Offline,1,4.4,2026-10-15
+1040,Joel Pillai,BBA,1,Central Campus,Management,Business Communication,R Programming,Organizational Behaviour,Sat,5-7 PM,Offline,3,4.1,2026-04-14
+1041,Akash Reddy,BA English,3,Central Campus,Languages,Content Writing,Video Editing,Linguistics,Mon,3-5 PM,Online,14,3.9,2026-07-04
+1042,Vikram Naik,B.Sc,3,Bannerghatta Road,Science and Math,Statistics,Python,Linear Algebra,Wed,10-12 PM,Online,1,4.4,2026-11-13
+1043,Aarav Iyer,B.Com,2,Central Campus,Commerce,Financial Accounting,Statistics,Corporate Accounting,Thu,3-5 PM,Online,10,4.1,2026-09-11
+1044,Varun Shetty,BA Visual Arts,3,Central Campus,Arts and Design,Photography,Python,Art History,Tue,8-10 AM,Online,5,3.8,2026-08-06
+1045,Rohan Naik,MBA,1,Central Campus,Management,Market Research,Python,Business Analytics,Mon,3-5 PM,Offline,3,3.5,2026-08-16
+1046,Ishita Fernandes,B.Com,1,Bannerghatta Road,Commerce,Excel,Public Speaking,Business Law,Wed,3-5 PM,Online,10,4.4,2026-07-03
+1047,Shreya Reddy,BA Languages,3,Central Campus,Languages,Spanish,Python,Translation Studies,Mon,10-12 PM,Offline,5,3.9,2026-10-23
+1048,Nandini Thomas,BA Psychology,1,Bannerghatta Road,Social Science,SPSS,French,Research Methods,Thu,3-5 PM,Online,16,4.5,2026-08-13
+1049,Pooja Iyer,BBA,2,Yeshwanthpur,Management,Digital Marketing,Python,Business Statistics,Wed,8-10 AM,Hybrid,22,4.3,2026-05-18
+1050,Kavya Pillai,BA Psychology,3,Central Campus,Social Science,Mindfulness and Stress Management,Content Writing,Cognitive Psychology,Wed,5-7 PM,Online,13,4.7,2026-03-20
+1051,Tarun Sharma,B.Com,1,Central Campus,Commerce,Cost Accounting,Public Speaking,Corporate Accounting,Tue,8-10 AM,Hybrid,1,3.9,2026-11-14
+1052,Sana Sharma,BA Visual Arts,3,Yeshwanthpur,Arts and Design,Video Editing,Web Development,Digital Illustration,Tue,10-12 PM,Hybrid,0,,2026-08-27
+1053,Manoj Rao,BCA,1,Central Campus,Technology,C Programming,Content Writing,Computer Networks,Thu,1-3 PM,Offline,24,4.3,2026-07-03
+1054,Samuel Joseph,MBA,2,Yeshwanthpur,Management,Financial Modelling,Statistics,Operations Management,Fri,10-12 PM,Online,3,4.4,2026-07-01
+1055,Priya Fernandes,B.Com,3,Central Campus,Commerce,Cost Accounting,Web Development,Corporate Accounting,Fri,1-3 PM,Offline,15,4.2,2026-01-21
+1056,Tarun Nair,BCA,2,Kengeri,Technology,Web Development,Statistics,Operating Systems,Wed,5-7 PM,Online,11,4.5,2026-08-04
+1057,Imran Gowda,MCA,1,Yeshwanthpur,Technology,Advanced Python,Statistics,Software Engineering,Sat,3-5 PM,Online,11,3.8,2026-07-16
+1058,Tanvi Shetty,BBA,2,Yeshwanthpur,Management,Digital Marketing,Excel,Entrepreneurship Development,Wed,8-10 AM,Hybrid,4,5.0,2026-10-29
+1059,Keerthi Kumar,BCA,1,Yeshwanthpur,Technology,SQL,Excel,Web Technologies,Thu,8-10 AM,Offline,4,3.6,2026-09-09
+1060,Shreya Fernandes,B.Com,1,Delhi NCR,Commerce,Banking Basics,Power BI,Financial Accounting,Thu,10-12 PM,Hybrid,20,5.0,2026-06-25
+1061,Anjali Menon,BCA,1,Central Campus,Technology,Java,UI/UX Design,DBMS,Thu,5-7 PM,Online,17,4.0,2026-05-07
+1062,Pooja Patel,B.Sc,2,Kengeri,Science and Math,Linear Algebra,Digital Marketing,Physics Lab,Mon,5-7 PM,Hybrid,18,4.0,2026-04-11
+1063,Ishita Das,BA Psychology,3,Yeshwanthpur,Social Science,Mindfulness and Stress Management,Statistics,Research Methods,Tue,8-10 AM,Hybrid,3,4.6,2026-10-09
+1064,Abhay Patel,BCA,2,Delhi NCR,Technology,Python,UI/UX Design,Computer Networks,Tue,5-7 PM,Online,6,4.1,2026-07-01
+1065,Sneha Iyer,BBA,1,Yeshwanthpur,Management,Business Communication,Excel,Organizational Behaviour,Wed,3-5 PM,Offline,11,5.0,2026-07-07
+1066,Nikhil Mathew,B.Sc,1,Yeshwanthpur,Science and Math,R Programming,REST APIs,Probability and Statistics,Wed,8-10 AM,Online,5,4.6,2026-01-03
+1067,Shreya Nair,MCA,2,Central Campus,Technology,Data Visualization,Negotiation,Software Engineering,Wed,8-10 AM,Offline,0,,2026-04-25
+1068,Neha Reddy,MBA,2,Bannerghatta Road,Management,Power BI,SQL,Strategic Management,Thu,5-7 PM,Offline,4,4.5,2026-07-28
+1069,Aditya Gowda,MBA,2,Bannerghatta Road,Management,Financial Modelling,Python,Strategic Management,Mon,10-12 PM,Offline,0,,2026-11-25
+1070,Divya Gowda,BBA,3,Central Campus,Management,Entrepreneurship,Excel,Marketing Management,Sat,3-5 PM,Online,18,4.3,2026-07-29
+1071,Aditya Nair,BBA,1,Delhi NCR,Management,Public Speaking,Cost Accounting,Entrepreneurship Development,Mon,10-12 PM,Online,6,4.5,2026-05-25
+1072,Neha Pillai,B.Com,1,Bannerghatta Road,Commerce,Banking Basics,Public Speaking,Cost Accounting,Wed,5-7 PM,Hybrid,0,,2026-10-26
+1073,Vikram Joseph,MBA,2,Bannerghatta Road,Management,Market Research,Public Speaking,Financial Management,Fri,1-3 PM,Online,7,4.9,2026-10-15
+1074,Rohan Singh,BA English,1,Central Campus,Languages,Script Writing,Digital Marketing,Translation Studies,Wed,1-3 PM,Online,2,4.2,2026-08-27
+1075,Fathima Patel,BA Psychology,1,Bannerghatta Road,Social Science,SPSS,Statistics,Statistics for Psychology,Sat,1-3 PM,Offline,14,4.0,2026-05-02
+1076,Deepak Pillai,BCA,2,Kengeri,Technology,Python,UI/UX Design,Python Programming,Tue,10-12 PM,Offline,22,4.3,2026-06-28
+1077,Ishita Thomas,MCA,2,Kengeri,Technology,REST APIs,Cost Accounting,Data Mining,Tue,3-5 PM,Online,0,,2026-11-07
+1078,Kavya Sharma,MBA,1,Central Campus,Management,Power BI,Data Visualization,Operations Management,Thu,3-5 PM,Offline,0,,2026-11-18
+1079,Manoj Khan,B.Sc,2,Kengeri,Science and Math,MATLAB,Content Writing,Physics Lab,Sat,5-7 PM,Online,23,3.8,2026-04-25
+1080,Aarav George,BA Psychology,2,Yeshwanthpur,Social Science,Survey Design,Graphic Design,Statistics for Psychology,Tue,3-5 PM,Hybrid,8,4.6,2026-10-05
+1081,Manoj Reddy,BCA,3,Central Campus,Technology,Web Development,UI/UX Design,Operating Systems,Sat,10-12 PM,Hybrid,15,4.5,2026-05-15
+1082,Ishita Joseph,B.Com,3,Yeshwanthpur,Commerce,Financial Accounting,Python,Corporate Accounting,Mon,1-3 PM,Hybrid,1,4.9,2026-08-31
+1083,Pooja Thomas,BBA,3,Delhi NCR,Management,Public Speaking,Excel,Organizational Behaviour,Tue,10-12 PM,Offline,1,4.0,2026-04-29
+1084,Kavya Nair,BA Languages,2,Central Campus,Languages,German,Graphic Design,Linguistics,Sat,8-10 AM,Hybrid,19,4.5,2026-07-09
+1085,Meera Hegde,BCA,1,Yeshwanthpur,Technology,SQL,Graphic Design,Python Programming,Tue,3-5 PM,Offline,31,4.1,2026-05-22
+1086,Anjali Singh,B.Com,3,Central Campus,Commerce,Excel,Financial Modelling,Income Tax,Tue,1-3 PM,Offline,2,4.3,2026-09-10
+1087,Priya Verma,BBA,1,Central Campus,Management,Digital Marketing,Advanced Python,Entrepreneurship Development,Mon,5-7 PM,Offline,27,4.5,2026-06-09
+1088,Sneha Menon,B.Com,1,Delhi NCR,Commerce,Financial Accounting,Python,Business Law,Sat,3-5 PM,Online,9,4.0,2026-09-04
+1089,Nandini Patel,BCA,2,Bannerghatta Road,Technology,Git and GitHub,Public Speaking,Operating Systems,Wed,8-10 AM,Offline,0,,2026-11-28
+1090,Deepak Mathew,BA Languages,1,Bannerghatta Road,Languages,Spoken English,Digital Marketing,Comparative Literature,Tue,8-10 AM,Offline,4,3.9,2026-08-08
+1091,Keerthi Mathew,BCA,1,Central Campus,Technology,Java,Public Speaking,Computer Networks,Wed,5-7 PM,Offline,12,4.1,2026-05-03
+1092,Vikram Singh,BA Languages,2,Bannerghatta Road,Languages,German,Graphic Design,Translation Studies,Sat,5-7 PM,Online,17,4.4,2026-07-28
+1093,Diya Hegde,B.Com,3,Kengeri,Commerce,Tally,SQL,Business Law,Tue,3-5 PM,Hybrid,1,3.8,2026-10-10
+1094,Karthik Gowda,MCA,2,Bannerghatta Road,Technology,Cloud Computing,Content Writing,Data Mining,Thu,1-3 PM,Online,8,3.6,2026-08-12
+1095,Meera Verma,BA Visual Arts,2,Kengeri,Arts and Design,Graphic Design,Editing and Proofreading,Media Studies,Thu,3-5 PM,Offline,13,3.7,2026-06-04
+1096,Kiran Singh,B.Com,1,Bannerghatta Road,Commerce,Tally,Public Speaking,Income Tax,Thu,10-12 PM,Offline,6,4.2,2026-10-08
+1097,Kavya Mathew,BCA,2,Central Campus,Technology,Python,Graphic Design,DBMS,Tue,3-5 PM,Online,13,3.6,2026-09-08
+1098,Vikram Shetty,B.Sc,1,Kengeri,Science and Math,R Programming,Python,Linear Algebra,Sat,10-12 PM,Offline,14,3.8,2026-07-22
+1099,Akash Thomas,BA English,1,Delhi NCR,Languages,Content Writing,Web Development,Creative Writing,Fri,5-7 PM,Offline,20,4.1,2026-07-17
+1100,Shreya Das,BA Languages,1,Bannerghatta Road,Languages,French,Tally,Linguistics,Thu,8-10 AM,Hybrid,5,3.9,2026-10-19
+1101,Nandini Singh,B.Com,1,Yeshwanthpur,Commerce,Stock Market Basics,Python,Financial Accounting,Wed,8-10 AM,Online,7,4.8,2026-07-15
+1102,Samuel Nair,B.Sc,3,Delhi NCR,Science and Math,Statistics,Python,Calculus,Wed,3-5 PM,Hybrid,10,3.7,2026-07-13
+1103,Keerthi Das,BA Psychology,2,Central Campus,Social Science,SPSS,Graphic Design,Cognitive Psychology,Fri,1-3 PM,Online,3,3.6,2026-08-14
+1104,Harsh Singh,BA Visual Arts,2,Bannerghatta Road,Arts and Design,Digital Illustration,Python,Media Studies,Fri,1-3 PM,Offline,2,3.3,2026-08-06
+1105,Aditya Das,BCA,2,Yeshwanthpur,Technology,Python,UI/UX Design,Computer Networks,Thu,8-10 AM,Offline,1,3.0,2026-11-03
+1106,Tarun Joseph,BCA,2,Delhi NCR,Technology,Java,UI/UX Design,Data Structures,Tue,8-10 AM,Offline,26,4.7,2026-05-19
+1107,Sneha Khan,B.Com,2,Kengeri,Commerce,Stock Market Basics,SQL,Cost Accounting,Tue,3-5 PM,Online,14,4.8,2026-06-23
+1108,Pooja D'Souza,B.Sc,3,Bannerghatta Road,Science and Math,R Programming,Web Development,Physics Lab,Thu,10-12 PM,Hybrid,2,5.0,2026-10-31
+1109,Tanvi Rao,MBA,1,Central Campus,Management,Power BI,Graphic Design,Financial Management,Fri,5-7 PM,Offline,30,4.0,2026-01-24
+1110,Varun Joseph,BCA,2,Kengeri,Technology,Python,Public Speaking,Operating Systems,Thu,10-12 PM,Online,17,4.2,2026-04-02
+1111,Tarun Naik,BA Psychology,1,Bannerghatta Road,Social Science,SPSS,Content Writing,Cognitive Psychology,Thu,1-3 PM,Online,11,4.5,2026-05-14
+1112,Sneha Pillai,B.Com,2,Central Campus,Commerce,Tally,Python,Cost Accounting,Mon,3-5 PM,Hybrid,30,3.6,2026-03-06
+1113,Lakshmi Joseph,BBA,2,Kengeri,Management,Event Management,Market Research,Entrepreneurship Development,Tue,10-12 PM,Hybrid,0,,2026-11-21
+1114,Nikhil Gowda,BBA,2,Yeshwanthpur,Management,Public Speaking,Excel,Business Statistics,Wed,5-7 PM,Offline,27,3.6,2026-03-07
+1115,Kavya Menon,B.Com,2,Central Campus,Commerce,Cost Accounting,Power BI,Business Law,Thu,5-7 PM,Hybrid,2,4.1,2026-05-13
+1116,Nandini Joseph,BA Visual Arts,3,Central Campus,Arts and Design,Video Editing,Web Development,Digital Illustration,Tue,3-5 PM,Hybrid,39,4.7,2026-04-02
+1117,Manoj Joseph,BCA,3,Central Campus,Technology,Python,Public Speaking,Data Structures,Fri,8-10 AM,Hybrid,6,4.4,2026-08-27
+1118,Divya Patel,MCA,2,Yeshwanthpur,Technology,Cloud Computing,Graphic Design,Machine Learning,Sat,10-12 PM,Online,6,4.6,2026-08-30
+1119,Priya Singh,BA Psychology,3,Delhi NCR,Social Science,Mindfulness and Stress Management,Content Writing,Statistics for Psychology,Thu,5-7 PM,Offline,27,4.8,2026-05-28
+1120,Kiran Sharma,BBA,1,Yeshwanthpur,Management,Public Speaking,Excel,Entrepreneurship Development,Sat,10-12 PM,Online,17,4.5,2026-06-21
+1121,Tanvi Verma,MBA,2,Central Campus,Management,Financial Modelling,SQL,Strategic Management,Thu,10-12 PM,Hybrid,7,4.3,2026-08-23
+1122,Sneha Fernandes,B.Com,2,Central Campus,Commerce,Tally,SQL,Cost Accounting,Fri,10-12 PM,Online,2,3.7,2026-06-14
+1123,Sanjay Thomas,BBA,2,Central Campus,Management,Digital Marketing,Graphic Design,Entrepreneurship Development,Tue,8-10 AM,Online,24,4.1,2026-02-20
+1124,Samuel Sharma,B.Com,1,Bannerghatta Road,Commerce,Excel,Python,Cost Accounting,Wed,3-5 PM,Online,0,,2026-10-23
+1125,Sneha Hegde,BA Visual Arts,2,Yeshwanthpur,Arts and Design,Graphic Design,Data Structures,Art History,Tue,10-12 PM,Online,5,4.6,2026-10-10
+1126,Diya Das,BCA,1,Central Campus,Technology,Data Structures,Graphic Design,DBMS,Wed,8-10 AM,Offline,6,4.1,2026-06-23
+1127,Aditya Hegde,BA Languages,2,Central Campus,Languages,Hindi Translation,Python,Linguistics,Mon,10-12 PM,Offline,16,3.4,2026-07-22
+1128,Manoj George,BA English,2,Central Campus,Languages,Academic Writing,Video Editing,Translation Studies,Fri,1-3 PM,Offline,6,4.7,2026-07-11
+1129,Zoya Hegde,BCA,2,Delhi NCR,Technology,Java,Editing and Proofreading,DBMS,Tue,1-3 PM,Offline,39,4.1,2026-01-26
+1130,Rahul Thomas,BCA,3,Kengeri,Technology,SQL,Graphic Design,Computer Networks,Thu,8-10 AM,Online,0,,2026-11-21
+1131,Tanvi Nair,MCA,1,Kengeri,Technology,Advanced Python,Content Writing,Advanced DBMS,Thu,1-3 PM,Online,13,3.6,2026-03-26
+1132,Fathima Bhat,BCA,3,Kengeri,Technology,Git and GitHub,Graphic Design,Web Technologies,Fri,5-7 PM,Hybrid,2,4.3,2026-10-11
+1133,Samuel Pillai,BA Languages,3,Central Campus,Languages,French,Excel,Phonetics,Sat,1-3 PM,Online,18,4.5,2026-04-18
+1134,Kavya Singh,BCA,2,Central Campus,Technology,Java,Financial Accounting,DBMS,Mon,1-3 PM,Online,6,3.8,2026-10-18
+1135,Tarun Menon,BA Languages,3,Kengeri,Languages,French,Debate,Phonetics,Sat,10-12 PM,Online,5,3.5,2026-01-31
+1136,Keerthi Thomas,B.Sc,1,Central Campus,Science and Math,Linear Algebra,Video Editing,Calculus,Wed,3-5 PM,Hybrid,4,3.3,2026-09-30
+1137,Aditya D'Souza,BCA,3,Kengeri,Technology,Data Structures,Graphic Design,Data Structures,Fri,3-5 PM,Offline,18,4.0,2026-03-21
+1138,Pooja Kumar,BCA,3,Delhi NCR,Technology,Python,Public Speaking,Web Technologies,Wed,1-3 PM,Online,14,4.1,2026-04-20
+1139,Nandini Iyer,BA English,2,Delhi NCR,Languages,Academic Writing,Digital Marketing,Linguistics,Fri,5-7 PM,Offline,1,4.6,2026-07-22
+1140,Imran Das,MCA,2,Central Campus,Technology,Advanced Python,Content Writing,Data Mining,Mon,5-7 PM,Hybrid,19,4.1,2026-07-20
+1141,Vikram Das,BA English,3,Central Campus,Languages,Content Writing,Web Development,British Literature,Wed,10-12 PM,Online,36,4.1,2026-01-24
+1142,Sneha Singh,BA Languages,3,Central Campus,Languages,Hindi Translation,Python,Comparative Literature,Sat,10-12 PM,Offline,2,4.4,2026-11-12
+1143,Akash George,MCA,1,Central Campus,Technology,REST APIs,Statistics,Cloud Computing,Fri,8-10 AM,Online,10,4.0,2026-09-16
+1144,Kavya D'Souza,BBA,1,Bannerghatta Road,Management,Public Speaking,Excel,Business Statistics,Sat,5-7 PM,Online,20,3.4,2026-06-29
+1145,Lakshmi Shetty,BBA,2,Central Campus,Management,Public Speaking,Content Writing,Marketing Management,Tue,10-12 PM,Online,0,,2026-11-12
+1146,Neha Mathew,BA Psychology,3,Bannerghatta Road,Social Science,Counselling Basics,Statistics,Cognitive Psychology,Thu,1-3 PM,Hybrid,7,4.8,2026-10-17
+1147,Keerthi Gowda,BA Psychology,3,Central Campus,Social Science,SPSS,Python,Research Methods,Sat,5-7 PM,Offline,8,3.6,2026-10-01
+1148,Vikram Patel,BA Languages,2,Central Campus,Languages,Spanish,Digital Marketing,Translation Studies,Sat,1-3 PM,Hybrid,21,3.5,2026-06-12
+1149,Sana Patel,BCA,1,Yeshwanthpur,Technology,Python,Graphic Design,DBMS,Mon,8-10 AM,Offline,18,4.3,2026-03-18
+1150,Keerthi Hegde,BA Psychology,2,Central Campus,Social Science,Counselling Basics,Excel,Research Methods,Tue,1-3 PM,Online,1,4.2,2026-11-10
+1151,Aditya Naik,BA Visual Arts,1,Bannerghatta Road,Arts and Design,UI/UX Design,Python,Design Principles,Wed,5-7 PM,Online,36,4.1,2026-04-07
+1152,Nandini Nair,BCA,3,Central Campus,Technology,Java,Excel,Operating Systems,Fri,5-7 PM,Online,33,4.1,2026-05-08
+1153,Lakshmi Sharma,BCA,1,Bannerghatta Road,Technology,Python,Excel,Python Programming,Thu,5-7 PM,Offline,2,4.6,2026-09-09
+1154,Ananya Bhat,B.Com,3,Central Campus,Commerce,Excel,Python,Income Tax,Fri,8-10 AM,Offline,1,3.2,2026-03-16
+1155,Diya Sharma,MCA,1,Bannerghatta Road,Technology,Data Visualization,Public Speaking,Software Engineering,Wed,3-5 PM,Hybrid,4,3.1,2026-04-14
+1156,Joel Hegde,BCA,1,Central Campus,Technology,SQL,UI/UX Design,Operating Systems,Mon,1-3 PM,Hybrid,26,5.0,2026-06-09
+1157,Divya George,BBA,1,Bannerghatta Road,Management,Business Communication,Python,Business Statistics,Tue,8-10 AM,Hybrid,11,4.0,2026-07-31
+1158,Karthik Sharma,BCA,3,Central Campus,Technology,Web Development,Graphic Design,Python Programming,Sat,10-12 PM,Offline,9,4.5,2026-07-22
+1159,Tanvi George,BA Languages,1,Bannerghatta Road,Languages,Spanish,Digital Marketing,Linguistics,Thu,3-5 PM,Hybrid,3,4.4,2026-10-04
+1160,Nikhil Menon,BBA,1,Kengeri,Management,Social Media Management,Graphic Design,Business Statistics,Fri,10-12 PM,Online,10,3.8,2026-05-31
+1161,Ishita Iyer,BA English,2,Central Campus,Languages,Creative Writing,Web Development,Linguistics,Wed,5-7 PM,Offline,15,5.0,2026-08-25
+1162,Aditya Sharma,B.Com,2,Central Campus,Commerce,Financial Accounting,Mindfulness and Stress Management,Cost Accounting,Wed,5-7 PM,Online,0,,2026-11-28
+1163,Akash Bhat,MBA,1,Delhi NCR,Management,Financial Modelling,Statistics,Financial Management,Fri,1-3 PM,Offline,16,3.4,2026-05-10
+1164,Rahul Mathew,BBA,3,Central Campus,Management,Entrepreneurship,Excel,Business Statistics,Wed,3-5 PM,Online,0,,2026-10-29
+1165,Rohan Reddy,BA Languages,2,Bannerghatta Road,Languages,German,Python,Translation Studies,Wed,3-5 PM,Online,9,4.9,2026-07-08
+1166,Divya Thomas,MBA,2,Kengeri,Management,Project Management,Python,Financial Management,Fri,5-7 PM,Hybrid,0,,2026-10-04
+1167,Joel Sharma,BA English,3,Central Campus,Languages,Academic Writing,Photography,Creative Writing,Thu,10-12 PM,Offline,12,4.0,2026-09-01
+1168,Kavya Iyer,MCA,2,Central Campus,Technology,Cloud Computing,Public Speaking,Advanced DBMS,Mon,8-10 AM,Offline,18,3.7,2026-05-03
+1169,Nikhil Rao,MCA,2,Central Campus,Technology,Data Visualization,Content Writing,Data Mining,Tue,8-10 AM,Hybrid,32,4.5,2026-01-20
+1170,Rohan Khan,MBA,1,Bannerghatta Road,Management,Market Research,Statistics,Financial Management,Sat,1-3 PM,Online,14,3.7,2026-08-01
+1171,Ishita Hegde,MBA,1,Yeshwanthpur,Management,Power BI,Content Writing,Business Analytics,Thu,8-10 AM,Online,8,4.5,2026-09-24
+1172,Zoya Joseph,MCA,1,Kengeri,Technology,Docker and DevOps,Counselling Basics,Data Mining,Tue,8-10 AM,Offline,0,,2026-05-11
+1173,Manoj Patel,BA Psychology,1,Central Campus,Social Science,Counselling Basics,Public Speaking,Developmental Psychology,Mon,1-3 PM,Offline,6,4.4,2026-06-27
+1174,Priya Sharma,B.Com,1,Bannerghatta Road,Commerce,Excel,Web Development,Corporate Accounting,Thu,3-5 PM,Hybrid,1,3.7,2026-11-17
+1175,Neha Fernandes,BA Psychology,3,Bannerghatta Road,Social Science,SPSS,Digital Marketing,Statistics for Psychology,Wed,10-12 PM,Offline,16,3.7,2026-04-18
+1176,Shreya Joseph,BA Visual Arts,1,Central Campus,Arts and Design,Graphic Design,Digital Marketing,Media Studies,Sat,3-5 PM,Online,8,4.5,2026-07-31
+1177,Meera Naik,MBA,1,Delhi NCR,Management,Financial Modelling,Data Visualization,Strategic Management,Thu,5-7 PM,Hybrid,3,4.4,2026-01-28
+1178,Keerthi Sharma,B.Com,3,Central Campus,Commerce,GST and Taxation,Power BI,Cost Accounting,Mon,3-5 PM,Online,1,4.4,2026-10-08
+1179,Riya Hegde,BA English,2,Yeshwanthpur,Languages,Content Writing,Graphic Design,Translation Studies,Fri,1-3 PM,Offline,22,4.3,2026-06-07
+1180,Rahul Reddy,MBA,1,Bannerghatta Road,Management,Market Research,Script Writing,Business Analytics,Sat,10-12 PM,Offline,0,,2026-11-09
+1181,Vikram Reddy,BBA,2,Yeshwanthpur,Management,Event Management,Python,Organizational Behaviour,Mon,3-5 PM,Online,0,,2026-09-02
+1182,Ishita Verma,BA Psychology,1,Bannerghatta Road,Social Science,Research Methods,Excel,Developmental Psychology,Wed,10-12 PM,Hybrid,6,3.6,2026-09-08
+1183,Imran Joseph,BA Visual Arts,2,Central Campus,Arts and Design,UI/UX Design,Digital Marketing,Design Principles,Mon,1-3 PM,Hybrid,1,3.9,2026-11-06
+1184,Rahul Pillai,BCA,2,Central Campus,Technology,C Programming,Graphic Design,Web Technologies,Tue,1-3 PM,Offline,19,4.3,2026-07-18
+1185,Fathima Menon,MBA,1,Central Campus,Management,Project Management,Public Speaking,Financial Management,Sat,8-10 AM,Offline,1,3.9,2026-10-16
+1186,Aarav Thomas,BA Visual Arts,1,Central Campus,Arts and Design,Video Editing,Web Development,Art History,Mon,1-3 PM,Offline,28,5.0,2026-06-11
+1187,Zoya Patel,BA Languages,2,Central Campus,Languages,French,Digital Marketing,Phonetics,Sat,1-3 PM,Hybrid,23,5.0,2026-06-14
+1188,Akash Das,B.Sc,2,Kengeri,Science and Math,Statistics,Content Writing,Linear Algebra,Mon,3-5 PM,Hybrid,2,4.0,2026-10-29
+1189,Harsh D'Souza,MBA,1,Delhi NCR,Management,Market Research,Graphic Design,Strategic Management,Wed,1-3 PM,Offline,10,4.2,2026-09-24
+1190,Pooja Hegde,BA English,1,Central Campus,Languages,Editing and Proofreading,Graphic Design,Creative Writing,Wed,10-12 PM,Online,4,3.2,2026-10-14
+1191,Varun Iyer,B.Com,3,Kengeri,Commerce,Excel,Digital Marketing,Financial Accounting,Mon,8-10 AM,Online,11,3.2,2026-03-16
+1192,Samuel Thomas,B.Sc,1,Kengeri,Science and Math,R Programming,Python,Linear Algebra,Thu,1-3 PM,Online,2,4.9,2026-11-02
+1193,Keerthi Singh,BBA,1,Central Campus,Management,Public Speaking,Graphic Design,Marketing Management,Wed,10-12 PM,Online,8,4.1,2026-10-02
+1194,Anjali Fernandes,B.Com,2,Central Campus,Commerce,Banking Basics,Python,Corporate Accounting,Fri,3-5 PM,Hybrid,9,3.9,2026-01-18
+1195,Meera George,BA Visual Arts,1,Central Campus,Arts and Design,Graphic Design,Financial Accounting,Design Principles,Fri,3-5 PM,Online,7,3.7,2026-01-30
+1196,Sana Nair,MCA,2,Central Campus,Technology,Machine Learning,Content Writing,Data Mining,Tue,8-10 AM,Hybrid,35,3.9,2026-01-19
+1197,Manoj Nair,B.Sc,2,Kengeri,Science and Math,Linear Algebra,Python,Probability and Statistics,Thu,1-3 PM,Hybrid,28,5.0,2026-02-26
+1198,Imran George,MCA,2,Kengeri,Technology,Cyber Security Basics,Statistics,Machine Learning,Fri,5-7 PM,Hybrid,15,4.0,2026-02-10
+1199,Aditya Shetty,B.Com,3,Central Campus,Commerce,Stock Market Basics,Python,Financial Accounting,Thu,5-7 PM,Offline,5,4.0,2026-07-29
+1200,Keerthi Rao,B.Sc,1,Kengeri,Science and Math,R Programming,Docker and DevOps,Physics Lab,Mon,8-10 AM,Offline,0,,2026-11-07
+1201,Tarun Reddy,BBA,1,Central Campus,Management,Public Speaking,Excel,Organizational Behaviour,Mon,1-3 PM,Offline,15,3.6,2026-05-03
+1202,Harsh Pillai,BA Languages,2,Central Campus,Languages,Kannada Translation,Graphic Design,Linguistics,Tue,10-12 PM,Offline,28,3.9,2026-05-25
+1203,Karthik Hegde,BBA,1,Central Campus,Management,Public Speaking,Financial Accounting,Business Statistics,Fri,3-5 PM,Hybrid,24,4.3,2026-04-02
+1204,Tarun Rao,B.Sc,1,Central Campus,Science and Math,Linear Algebra,Digital Marketing,Calculus,Fri,1-3 PM,Offline,3,4.0,2026-10-23
+1205,Anjali Reddy,BBA,2,Central Campus,Management,Business Communication,Video Editing,Marketing Management,Fri,1-3 PM,Hybrid,3,3.4,2026-09-30
+1206,Ananya Verma,BA Visual Arts,1,Central Campus,Arts and Design,Digital Illustration,Content Writing,Media Studies,Sat,1-3 PM,Hybrid,2,4.5,2026-10-27
+1207,Tanvi Thomas,BBA,2,Central Campus,Management,Event Management,Content Writing,Organizational Behaviour,Fri,3-5 PM,Offline,3,4.2,2026-08-10
+1208,Joel Iyer,MCA,1,Central Campus,Technology,Cloud Computing,Project Management,Software Engineering,Fri,10-12 PM,Online,11,4.6,2026-09-07
+1209,Imran Naik,B.Com,1,Central Campus,Commerce,Excel,SQL,Cost Accounting,Fri,8-10 AM,Offline,20,3.9,2026-05-07
+1210,Manoj Singh,BCA,1,Delhi NCR,Technology,Python,UI/UX Design,Operating Systems,Tue,1-3 PM,Online,8,4.1,2026-08-07
+1211,Akash Naik,BCA,1,Yeshwanthpur,Technology,Python,Financial Accounting,DBMS,Wed,8-10 AM,Offline,0,,2026-11-24
+1212,Vikram Kumar,BCA,1,Kengeri,Technology,SQL,Stock Market Basics,Data Structures,Fri,3-5 PM,Hybrid,31,4.3,2026-02-25
+1213,Shreya D'Souza,B.Com,2,Central Campus,Commerce,Financial Accounting,Power BI,Financial Accounting,Tue,5-7 PM,Online,12,4.0,2026-07-23
+1214,Sanjay Mathew,B.Sc,2,Central Campus,Science and Math,Statistics,Graphic Design,Calculus,Mon,8-10 AM,Online,35,3.9,2026-04-30
+1215,Varun Sharma,MCA,2,Delhi NCR,Technology,Docker and DevOps,Project Management,Software Engineering,Mon,10-12 PM,Online,0,,2026-08-06
+1216,Deepak Nair,BA Visual Arts,2,Yeshwanthpur,Arts and Design,Digital Illustration,Web Development,Media Studies,Fri,10-12 PM,Online,3,3.8,2026-10-03
+1217,Deepak Verma,BCA,2,Kengeri,Technology,SQL,Advanced Python,DBMS,Thu,8-10 AM,Offline,12,4.3,2026-07-27
+1218,Shreya Sharma,BA English,1,Delhi NCR,Languages,Creative Writing,Web Development,Translation Studies,Wed,1-3 PM,Online,4,4.2,2026-08-16
+1219,Tarun Mathew,B.Com,1,Kengeri,Commerce,Financial Accounting,Business Communication,Business Law,Fri,5-7 PM,Offline,22,4.4,2026-04-26
+1220,Abhay Das,BCA,1,Central Campus,Technology,Python,Graphic Design,Operating Systems,Tue,5-7 PM,Offline,2,5.0,2026-05-16
+1221,Meera Fernandes,BA Visual Arts,3,Central Campus,Arts and Design,Photography,Web Development,Art History,Wed,1-3 PM,Online,7,4.7,2026-02-11
+1222,Rohan Kumar,BCA,1,Bannerghatta Road,Technology,Java,Graphic Design,Data Structures,Tue,10-12 PM,Offline,6,4.2,2026-06-05
+1223,Karthik Patel,BA Visual Arts,1,Delhi NCR,Arts and Design,Video Editing,Digital Marketing,Digital Illustration,Wed,3-5 PM,Online,20,4.5,2026-04-04
+1224,Deepak Bhat,BA English,3,Kengeri,Languages,Editing and Proofreading,Web Development,Linguistics,Tue,10-12 PM,Hybrid,0,,2026-10-25
+1225,Keerthi Khan,MCA,1,Delhi NCR,Technology,Data Visualization,Public Speaking,Software Engineering,Tue,3-5 PM,Offline,4,4.5,2026-06-17
+1226,Manoj Menon,B.Sc,3,Yeshwanthpur,Science and Math,MATLAB,Excel,Linear Algebra,Thu,1-3 PM,Online,5,4.0,2026-07-30
+1227,Sana Mathew,BA English,1,Central Campus,Languages,Content Writing,Graphic Design,British Literature,Mon,10-12 PM,Hybrid,15,3.4,2026-08-13
+1228,Karthik Mathew,BA Visual Arts,3,Bannerghatta Road,Arts and Design,Graphic Design,Spoken English,Design Principles,Thu,1-3 PM,Online,2,4.4,2026-11-10
+1229,Tarun Thomas,BA Psychology,2,Bannerghatta Road,Social Science,SPSS,Excel,Research Methods,Thu,1-3 PM,Online,10,3.9,2026-07-27
+1230,Rohan Fernandes,BBA,3,Central Campus,Management,Digital Marketing,Android App Basics,Organizational Behaviour,Wed,1-3 PM,Offline,2,4.1,2026-07-17
+1231,Zoya Reddy,B.Sc,1,Yeshwanthpur,Science and Math,Linear Algebra,Python,Linear Algebra,Tue,10-12 PM,Hybrid,3,5.0,2026-11-08
+1232,Karthik Singh,BA Visual Arts,2,Kengeri,Arts and Design,Graphic Design,Creative Writing,Art History,Tue,1-3 PM,Hybrid,25,3.7,2026-04-14
+1233,Pooja Menon,BCA,2,Central Campus,Technology,SQL,UI/UX Design,DBMS,Mon,8-10 AM,Offline,16,4.1,2026-07-19
+1234,Tanvi Patel,B.Sc,2,Central Campus,Science and Math,Linear Algebra,Content Writing,Probability and Statistics,Wed,10-12 PM,Offline,4,4.2,2026-09-11
+1235,Tanvi D'Souza,B.Sc,2,Yeshwanthpur,Science and Math,Linear Algebra,Graphic Design,Numerical Methods,Wed,5-7 PM,Online,9,4.0,2026-05-12
+1236,Akash D'Souza,BCA,3,Bannerghatta Road,Technology,Java,Public Speaking,Data Structures,Sat,8-10 AM,Online,7,4.7,2026-05-29
+1237,Lakshmi Fernandes,BCA,3,Central Campus,Technology,Data Structures,Financial Accounting,DBMS,Tue,5-7 PM,Hybrid,3,4.8,2026-11-01
+1238,Sneha Naik,B.Sc,3,Central Campus,Science and Math,R Programming,Public Speaking,Physics Lab,Wed,10-12 PM,Hybrid,1,3.9,2026-11-08
+1239,Ananya D'Souza,B.Com,1,Kengeri,Commerce,Tally,Power BI,Income Tax,Sat,10-12 PM,Hybrid,2,4.2,2026-11-15
+1240,Zoya Rao,BA Visual Arts,1,Delhi NCR,Arts and Design,Graphic Design,Web Development,Media Studies,Mon,10-12 PM,Online,16,4.4,2026-04-18
+1241,Sana Verma,MCA,1,Central Campus,Technology,REST APIs,Entrepreneurship,Data Mining,Wed,10-12 PM,Online,18,4.2,2026-08-09
+1242,Imran Khan,B.Com,2,Central Campus,Commerce,Excel,Power BI,Business Law,Fri,8-10 AM,Online,1,5.0,2026-11-12
+1243,Akash Singh,MCA,2,Delhi NCR,Technology,Advanced Python,Spanish,Advanced DBMS,Tue,10-12 PM,Hybrid,24,4.2,2026-03-31
+1244,Aarav Gowda,MBA,2,Yeshwanthpur,Management,Power BI,Statistics,Business Analytics,Sat,3-5 PM,Online,2,3.7,2026-08-12
+1245,Meera Kumar,BBA,1,Central Campus,Management,Digital Marketing,Video Editing,Marketing Management,Mon,3-5 PM,Online,1,4.4,2026-10-01
+1246,Diya Bhat,BA Visual Arts,2,Central Campus,Arts and Design,Photography,Python,Digital Illustration,Fri,10-12 PM,Hybrid,22,3.7,2026-03-02
+1247,Arjun Kumar,BBA,3,Central Campus,Management,Public Speaking,Excel,Entrepreneurship Development,Sat,5-7 PM,Offline,9,3.7,2026-09-02
+1248,Diya Thomas,BCA,3,Yeshwanthpur,Technology,SQL,Excel,Operating Systems,Tue,1-3 PM,Online,18,3.9,2026-07-28
+1249,Karthik D'Souza,MBA,1,Central Campus,Management,Market Research,Graphic Design,Business Analytics,Mon,8-10 AM,Offline,32,3.6,2025-12-14
+1250,Fathima Verma,MCA,2,Yeshwanthpur,Technology,Advanced Python,Public Speaking,Machine Learning,Sat,8-10 AM,Offline,0,,2026-10-30
+1251,Tarun Singh,B.Com,1,Kengeri,Commerce,Financial Accounting,SQL,Income Tax,Tue,8-10 AM,Online,2,4.3,2026-07-17
+1252,Divya Fernandes,BA Languages,2,Delhi NCR,Languages,French,Digital Marketing,Comparative Literature,Wed,3-5 PM,Online,0,,2026-11-23
+1253,Ananya Nair,B.Sc,1,Kengeri,Science and Math,R Programming,Graphic Design,Probability and Statistics,Thu,1-3 PM,Online,1,4.5,2026-07-25
+1254,Deepak Sharma,BA Visual Arts,3,Kengeri,Arts and Design,Sketching,Digital Marketing,Digital Illustration,Wed,10-12 PM,Hybrid,19,3.9,2026-01-20
+1255,Diya Iyer,B.Com,2,Kengeri,Commerce,Tally,SQL,Financial Accounting,Wed,1-3 PM,Offline,4,3.7,2026-10-13
+1256,Nandini Shetty,BA English,2,Kengeri,Languages,Editing and Proofreading,Excel,Linguistics,Tue,3-5 PM,Offline,0,,2026-11-15
+1257,Pooja Sharma,BBA,3,Central Campus,Management,Public Speaking,Financial Accounting,Marketing Management,Thu,1-3 PM,Offline,6,4.1,2026-07-30
+1258,Kiran Khan,BBA,2,Bannerghatta Road,Management,Public Speaking,Financial Accounting,Business Statistics,Sat,5-7 PM,Offline,8,3.4,2026-08-11
+1259,Varun Khan,MBA,2,Central Campus,Management,Financial Modelling,Data Visualization,Operations Management,Wed,1-3 PM,Hybrid,0,,2026-11-26
+1260,Lakshmi Das,MCA,2,Delhi NCR,Technology,Cloud Computing,Java,Software Engineering,Wed,1-3 PM,Online,5,3.8,2026-07-24
+1261,Sanjay Rao,BBA,3,Central Campus,Management,Public Speaking,Financial Accounting,Organizational Behaviour,Wed,10-12 PM,Online,2,4.8,2026-09-14
+1262,Divya Singh,B.Com,3,Kengeri,Commerce,Financial Accounting,Power BI,Corporate Accounting,Fri,5-7 PM,Hybrid,5,3.8,2026-10-24
+1263,Rohan D'Souza,B.Sc,3,Yeshwanthpur,Science and Math,Lab Report Writing,Counselling Basics,Probability and Statistics,Tue,10-12 PM,Hybrid,6,4.5,2026-06-18
+1264,Tarun Hegde,BA Visual Arts,3,Kengeri,Arts and Design,Sketching,Digital Marketing,Art History,Fri,3-5 PM,Offline,1,4.3,2026-10-24
+1265,Sneha Bhat,B.Com,3,Central Campus,Commerce,Cost Accounting,Public Speaking,Cost Accounting,Mon,8-10 AM,Offline,3,3.7,2026-06-05
+1266,Aarav Sharma,BBA,1,Central Campus,Management,Public Speaking,Video Editing,Marketing Management,Fri,10-12 PM,Offline,36,4.4,2026-04-03
+1267,Samuel Mathew,BA English,3,Delhi NCR,Languages,Debate,Digital Marketing,Translation Studies,Wed,3-5 PM,Offline,14,4.9,2026-07-22
+1268,Varun Nair,BCA,3,Bannerghatta Road,Technology,Data Structures,Excel,DBMS,Fri,10-12 PM,Online,23,4.2,2026-04-19
+1269,Joel Das,B.Sc,3,Yeshwanthpur,Science and Math,Calculus,Python,Calculus,Sat,8-10 AM,Offline,12,4.4,2026-04-27
+1270,Tanvi Singh,MCA,1,Yeshwanthpur,Technology,Cloud Computing,Digital Marketing,Advanced DBMS,Fri,1-3 PM,Offline,0,,2026-07-10
+1271,Kiran Pillai,BCA,2,Kengeri,Technology,Python,Cloud Computing,Python Programming,Mon,10-12 PM,Offline,3,4.9,2026-04-14
+1272,Anjali Kumar,B.Com,2,Kengeri,Commerce,Tally,SQL,Income Tax,Fri,8-10 AM,Hybrid,5,4.2,2026-07-20
+1273,Nandini Naik,BCA,1,Delhi NCR,Technology,Python,Kannada Translation,Computer Networks,Fri,8-10 AM,Offline,16,4.6,2026-03-01
+1274,Shreya Kumar,MCA,2,Kengeri,Technology,Advanced Python,Content Writing,Advanced DBMS,Fri,10-12 PM,Offline,2,5.0,2026-05-04
+1275,Aditya Rao,BCA,1,Yeshwanthpur,Technology,Web Development,Project Management,Computer Networks,Tue,5-7 PM,Offline,0,,2026-11-14
+1276,Pooja Rao,BCA,3,Central Campus,Technology,Java,Graphic Design,DBMS,Sat,3-5 PM,Offline,12,4.8,2026-07-19
+1277,Abhay Mathew,BCA,2,Yeshwanthpur,Technology,Web Development,Graphic Design,DBMS,Tue,1-3 PM,Offline,29,4.9,2026-04-11
+1278,Arjun Verma,BA Psychology,1,Bannerghatta Road,Social Science,Research Methods,Content Writing,Developmental Psychology,Tue,10-12 PM,Hybrid,24,5.0,2026-06-20
+1279,Meera Sharma,BCA,3,Yeshwanthpur,Technology,Web Development,Graphic Design,Web Technologies,Thu,5-7 PM,Online,12,4.6,2026-08-01
+1280,Meera Menon,B.Com,2,Yeshwanthpur,Commerce,GST and Taxation,Market Research,Income Tax,Wed,8-10 AM,Offline,0,,2026-10-11
+1281,Fathima Thomas,B.Com,1,Central Campus,Commerce,Tally,Digital Marketing,Business Law,Fri,8-10 AM,Offline,10,3.9,2026-08-29
+1282,Pooja Das,BA Psychology,1,Delhi NCR,Social Science,Research Methods,Excel,Developmental Psychology,Thu,5-7 PM,Offline,0,,2026-06-26
+1283,Rohan Das,B.Sc,1,Bannerghatta Road,Science and Math,Statistics,Tally,Linear Algebra,Sat,10-12 PM,Online,4,3.7,2026-08-22
+1284,Priya Menon,BA Visual Arts,3,Bannerghatta Road,Arts and Design,Video Editing,Digital Marketing,Art History,Mon,10-12 PM,Offline,0,,2026-05-31
+1285,Manoj Thomas,B.Sc,3,Yeshwanthpur,Science and Math,Statistics,Python,Linear Algebra,Mon,1-3 PM,Online,0,,2026-10-24
+1286,Akash Menon,BCA,3,Yeshwanthpur,Technology,Web Development,UI/UX Design,Web Technologies,Wed,1-3 PM,Online,10,4.3,2026-03-06
+1287,Kavya Thomas,BCA,3,Central Campus,Technology,SQL,Editing and Proofreading,Computer Networks,Sat,1-3 PM,Offline,3,4.2,2026-10-31
+1288,Karthik Nair,BCA,2,Yeshwanthpur,Technology,Android App Basics,Content Writing,Web Technologies,Sat,5-7 PM,Offline,3,3.9,2026-07-18
+1289,Nandini Menon,BBA,2,Bannerghatta Road,Management,Digital Marketing,Video Editing,Entrepreneurship Development,Tue,8-10 AM,Hybrid,17,4.5,2026-06-10
+1290,Harsh Sharma,B.Com,1,Kengeri,Commerce,Financial Accounting,Python,Business Law,Fri,5-7 PM,Hybrid,34,4.8,2026-05-01
+1291,Kiran Mathew,BA English,3,Delhi NCR,Languages,Creative Writing,Cyber Security Basics,Linguistics,Wed,10-12 PM,Online,11,4.1,2026-05-15
+1292,Harsh Bhat,B.Sc,2,Central Campus,Science and Math,Statistics,Public Speaking,Calculus,Mon,8-10 AM,Hybrid,24,3.5,2026-05-24
+1293,Tarun Kumar,MCA,2,Kengeri,Technology,REST APIs,Graphic Design,Software Engineering,Sat,3-5 PM,Offline,8,4.1,2026-09-13
+1294,Sneha D'Souza,BCA,2,Central Campus,Technology,Python,French,DBMS,Fri,5-7 PM,Hybrid,4,4.5,2026-11-04
+1295,Anjali Thomas,BBA,1,Kengeri,Management,Event Management,Video Editing,Marketing Management,Wed,5-7 PM,Offline,3,4.2,2026-09-24
+1296,Harsh Khan,BA Languages,3,Bannerghatta Road,Languages,German,Mindfulness and Stress Management,Linguistics,Fri,1-3 PM,Online,23,3.7,2026-02-07
+1297,Harsh Fernandes,BA Languages,3,Bannerghatta Road,Languages,German,Graphic Design,Comparative Literature,Wed,10-12 PM,Offline,8,4.8,2026-07-04
+1298,Zoya Menon,BA Visual Arts,1,Central Campus,Arts and Design,Video Editing,Excel,Design Principles,Tue,10-12 PM,Offline,14,4.6,2026-08-14
+1299,Pooja Naik,MBA,1,Bannerghatta Road,Management,Power BI,SQL,Financial Management,Sat,1-3 PM,Offline,1,4.1,2026-07-13
+1300,Karthik George,BA Visual Arts,1,Bannerghatta Road,Arts and Design,Photography,Content Writing,Digital Illustration,Tue,1-3 PM,Offline,12,4.2,2026-08-16
+1301,Sanjay Menon,BA English,1,Central Campus,Languages,Creative Writing,Digital Marketing,Creative Writing,Wed,5-7 PM,Online,1,3.8,2026-05-13
+1302,Kavya Shetty,MCA,1,Kengeri,Technology,Cyber Security Basics,Counselling Basics,Data Mining,Tue,1-3 PM,Offline,11,4.5,2026-03-12
+1303,Pooja Verma,B.Com,1,Bannerghatta Road,Commerce,GST and Taxation,Cyber Security Basics,Financial Accounting,Tue,8-10 AM,Hybrid,28,4.6,2025-12-08
+1304,Priya D'Souza,BBA,3,Central Campus,Management,Entrepreneurship,Digital Illustration,Entrepreneurship Development,Thu,1-3 PM,Online,23,4.2,2026-05-01
+1305,Pooja Mathew,BBA,3,Central Campus,Management,Entrepreneurship,Financial Accounting,Marketing Management,Sat,8-10 AM,Hybrid,12,3.7,2026-05-27
+1306,Abhay Bhat,B.Sc,3,Central Campus,Science and Math,Statistics,SQL,Physics Lab,Sat,5-7 PM,Online,11,4.1,2026-03-15
+1307,Akash Hegde,BA Languages,2,Central Campus,Languages,French,Video Editing,Translation Studies,Thu,3-5 PM,Online,11,4.4,2026-07-14
+1308,Rahul Shetty,MCA,1,Delhi NCR,Technology,Docker and DevOps,Public Speaking,Data Mining,Tue,8-10 AM,Offline,18,4.0,2026-01-17
+1309,Imran Sharma,BA English,2,Central Campus,Languages,Editing and Proofreading,Web Development,British Literature,Sat,1-3 PM,Offline,9,4.3,2026-04-05
+1310,Imran Iyer,BCA,1,Central Campus,Technology,SQL,Public Speaking,Web Technologies,Tue,10-12 PM,Offline,7,3.9,2026-10-11
